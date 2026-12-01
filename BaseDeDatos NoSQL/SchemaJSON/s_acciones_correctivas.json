@@ -1,0 +1,41 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Validación de esquema para acciones_correctivas",
+    "required": [
+      "id_accion", "id_hallazgo", "id_responsable", "severidad",
+      "descripcion", "fecha_asignacion", "fecha_limite",
+      "estado_actual", "historial_estados"
+    ],
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_accion": { "bsonType": "int", "minimum": 1 },
+      "id_hallazgo": { "bsonType": "int", "minimum": 1 },
+      "id_responsable": { "bsonType": "int", "minimum": 1 },
+      "responsable_nombre": { "bsonType": "string", "minLength": 2 },
+      "severidad": { "bsonType": "string", "minLength": 2 },
+      "descripcion": { "bsonType": "string", "minLength": 5 },
+      "fecha_asignacion": { "bsonType": "date" },
+      "fecha_limite": { "bsonType": "date" },
+      "fecha_cierre": { "bsonType": ["date", "null"] },
+      "estado_actual": {
+        "enum": ["Pendiente", "En Proceso", "Subsanado", "Verificado"]
+      },
+      "historial_estados": {
+        "bsonType": "array",
+        "minItems": 1,
+        "items": {
+          "bsonType": "object",
+          "required": ["numero_cambio", "estado", "id_empleado", "fecha_cambio"],
+          "properties": {
+            "numero_cambio": { "bsonType": "int", "minimum": 1 },
+            "estado": { "enum": ["Pendiente", "En Proceso", "Subsanado", "Verificado"] },
+            "id_empleado": { "bsonType": "int", "minimum": 1 },
+            "fecha_cambio": { "bsonType": "date" },
+            "comentario": { "bsonType": ["string", "null"] }
+          }
+        }
+      }
+    }
+  }
+}

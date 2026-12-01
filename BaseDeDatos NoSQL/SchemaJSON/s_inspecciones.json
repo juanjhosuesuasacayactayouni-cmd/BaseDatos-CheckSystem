@@ -1,0 +1,38 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Validación de esquema para inspecciones",
+    "required": [
+      "id_inspeccion", "tipo_inspeccion", "fecha_inspeccion",
+      "id_area", "area_nombre", "id_inspector", "inspector_nombre", "hallazgos"
+    ],
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_inspeccion": { "bsonType": "int", "minimum": 1 },
+      "tipo_inspeccion": { "enum": ["Periodica", "Inopinada"] },
+      "fecha_programada": { "bsonType": ["date", "null"] },
+      "fecha_inspeccion": { "bsonType": "date" },
+      "id_area": { "bsonType": "int", "minimum": 1 },
+      "area_nombre": { "bsonType": "string", "minLength": 2 },
+      "id_inspector": { "bsonType": "int", "minimum": 1 },
+      "inspector_nombre": { "bsonType": "string", "minLength": 2 },
+      "observaciones": { "bsonType": ["string", "null"] },
+      "hallazgos": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "id_hallazgo", "id_peligro_riesgo",
+            "descripcion", "nivel_riesgo_momentaneo"
+          ],
+          "properties": {
+            "id_hallazgo": { "bsonType": "int", "minimum": 1 },
+            "id_peligro_riesgo": { "bsonType": "int", "minimum": 1 },
+            "descripcion": { "bsonType": "string", "minLength": 5 },
+            "nivel_riesgo_momentaneo": { "bsonType": "string", "minLength": 2 }
+          }
+        }
+      }
+    }
+  }
+}

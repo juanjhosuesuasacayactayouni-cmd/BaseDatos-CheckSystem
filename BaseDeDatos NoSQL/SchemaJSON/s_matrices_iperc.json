@@ -1,0 +1,50 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Validación de esquema para matrices_iperc",
+    "required": [
+      "id_matriz", "numero_version", "fecha_elaboracion",
+      "vigente", "puesto_trabajo", "peligros"
+    ],
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_matriz": { "bsonType": "int", "minimum": 1 },
+      "numero_version": { "bsonType": "int", "minimum": 1 },
+      "fecha_elaboracion": { "bsonType": "date" },
+      "vigente": { "bsonType": "bool" },
+      "motivo_actualizacion": { "bsonType": ["string", "null"] },
+      "puesto_trabajo": {
+        "bsonType": "object",
+        "required": ["id_puesto", "nombre", "area", "sede"],
+        "properties": {
+          "id_puesto": { "bsonType": "int", "minimum": 1 },
+          "nombre": { "bsonType": "string", "minLength": 2 },
+          "area": { "bsonType": "string", "minLength": 2 },
+          "sede": { "bsonType": "string", "minLength": 2 }
+        }
+      },
+      "peligros": {
+        "bsonType": "array",
+        "minItems": 1,
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "id_peligro_riesgo", "actividad", "peligro", "tipo_peligro",
+            "riesgo_asociado", "nivel_riesgo_inicial", "medidas_control",
+            "nivel_riesgo_residual"
+          ],
+          "properties": {
+            "id_peligro_riesgo": { "bsonType": "int", "minimum": 1 },
+            "actividad": { "bsonType": "string", "minLength": 3 },
+            "peligro": { "bsonType": "string", "minLength": 3 },
+            "tipo_peligro": { "bsonType": "string", "minLength": 3 },
+            "riesgo_asociado": { "bsonType": "string", "minLength": 3 },
+            "nivel_riesgo_inicial": { "bsonType": "string", "minLength": 2 },
+            "medidas_control": { "bsonType": "string", "minLength": 5 },
+            "nivel_riesgo_residual": { "bsonType": "string", "minLength": 2 }
+          }
+        }
+      }
+    }
+  }
+}

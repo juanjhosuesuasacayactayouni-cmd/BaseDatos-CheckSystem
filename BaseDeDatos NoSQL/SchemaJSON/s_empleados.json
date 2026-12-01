@@ -1,0 +1,33 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Validación de esquema para empleados",
+    "required": [
+      "id_empleado", "nombres", "apellidos", "dni",
+      "correo", "cargo", "puesto", "area", "sede", "activo"
+    ],
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_empleado": { "bsonType": "int", "minimum": 1 },
+      "nombres": { "bsonType": "string", "minLength": 2 },
+      "apellidos": { "bsonType": "string", "minLength": 2 },
+      "dni": {
+        "bsonType": "string",
+        "pattern": "^[0-9]{8}$",
+        "minLength": 8,
+        "maxLength": 8,
+        "description": "DNI peruano compuesto exactamente por 8 dígitos numéricos"
+      },
+      "correo": {
+        "bsonType": "string",
+        "pattern": "^.+@.+\\..+$",
+        "description": "Correo electrónico institucional con formato válido"
+      },
+      "cargo": { "bsonType": "string", "minLength": 2 },
+      "puesto": { "bsonType": "string", "minLength": 2 },
+      "area": { "bsonType": "string", "minLength": 2 },
+      "sede": { "bsonType": "string", "minLength": 2 },
+      "activo": { "bsonType": "bool" }
+    }
+  }
+}

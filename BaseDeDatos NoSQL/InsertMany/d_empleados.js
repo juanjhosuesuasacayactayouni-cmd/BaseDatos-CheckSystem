@@ -1,0 +1,297 @@
+db.empleados.insertMany([
+  // --- Equipo de Seguridad y Salud en el Trabajo (Inspectores / Registradores) ---
+  {
+    id_empleado: NumberInt(1),
+    nombres: "Carlos",
+    apellidos: "Mendoza Ríos",
+    dni: "41258934",
+    correo: "cmendoza@industriasandinas.pe",
+    cargo: "Supervisor",
+    puesto: "Supervisor de Seguridad y Salud en el Trabajo",
+    area: "Seguridad y Salud en el Trabajo",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(2),
+    nombres: "Valeria",
+    apellidos: "Paredes Quispe",
+    dni: "45891203",
+    correo: "vparedes@industriasandinas.pe",
+    cargo: "Supervisor",
+    puesto: "Supervisora de Seguridad y Salud en el Trabajo",
+    area: "Seguridad y Salud en el Trabajo",
+    sede: "Almacén Callao",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(3),
+    nombres: "Jorge Luis",
+    apellidos: "Huamán Soto",
+    dni: "43672189",
+    correo: "jhuaman@industriasandinas.pe",
+    cargo: "Supervisor",
+    puesto: "Supervisor de Seguridad y Salud en el Trabajo",
+    area: "Seguridad y Salud en el Trabajo",
+    sede: "Planta Arequipa",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(4),
+    nombres: "Diana Carolina",
+    apellidos: "Torres Vega",
+    dni: "40983412",
+    correo: "dtorres@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefa Corporativa de Seguridad y Salud en el Trabajo",
+    area: "Seguridad y Salud en el Trabajo",
+    sede: "Sede San Isidro",
+    activo: true
+  },
+
+  // --- Jefes de Área (Responsables de Medidas Preventivas y Registradores) ---
+  {
+    id_empleado: NumberInt(5),
+    nombres: "Ricardo Alfonso",
+    apellidos: "Salazar León",
+    dni: "29845610",
+    correo: "rsalazar@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefe de Producción",
+    area: "Producción",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(6),
+    nombres: "Patricia Elena",
+    apellidos: "Chávez Morales",
+    dni: "42310987",
+    correo: "pchavez@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefa de Logística y Almacén",
+    area: "Logística y Almacén",
+    sede: "Almacén Callao",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(7),
+    nombres: "Fernando Javier",
+    apellidos: "Castro Vargas",
+    dni: "41876543",
+    correo: "fcastro@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefe de Mantenimiento Industrial",
+    area: "Mantenimiento",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(8),
+    nombres: "Lucía Beatriz",
+    apellidos: "Ramos Delgado",
+    dni: "44562319",
+    correo: "lramos@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefa de Calidad y Laboratorio",
+    area: "Calidad y Laboratorio",
+    sede: "Planta Arequipa",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(9),
+    nombres: "Miguel Ángel",
+    apellidos: "Gutiérrez Flores",
+    dni: "18145290",
+    correo: "mgutierrez@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefe de Distribución y Flota",
+    area: "Distribución",
+    sede: "Base Trujillo",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(10),
+    nombres: "Claudia Milagros",
+    apellidos: "Navarro Silva",
+    dni: "43219876",
+    correo: "cnavarro@industriasandinas.pe",
+    cargo: "Jefe",
+    puesto: "Jefa de Administración y Finanzas",
+    area: "Administración y Finanzas",
+    sede: "Sede San Isidro",
+    activo: true
+  },
+
+  // --- Personal Operativo, Técnico y Administrativo ---
+  {
+    id_empleado: NumberInt(11),
+    nombres: "Luis Enrique",
+    apellidos: "Quispe Mamani",
+    dni: "47651238",
+    correo: "lquispe@industriasandinas.pe",
+    cargo: "Operario",
+    puesto: "Soldador Homologado 3G",
+    area: "Producción",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(12),
+    nombres: "Héctor Raúl",
+    apellidos: "Villanueva Cruz",
+    dni: "48234901",
+    correo: "hvillanueva@industriasandinas.pe",
+    cargo: "Operario",
+    puesto: "Operario de Esmerilado y Acabados",
+    area: "Producción",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(13),
+    nombres: "Marco Antonio",
+    apellidos: "Condori Apaza",
+    dni: "70128456",
+    correo: "mcondori@industriasandinas.pe",
+    cargo: "Operario",
+    puesto: "Operador de Torno CNC",
+    area: "Producción",
+    sede: "Planta Arequipa",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(14),
+    nombres: "José Manuel",
+    apellidos: "Rojas Peña",
+    dni: "46390124",
+    correo: "jrojas@industriasandinas.pe",
+    cargo: "Operario",
+    puesto: "Operador de Montacargas Eléctrico",
+    area: "Logística y Almacén",
+    sede: "Almacén Callao",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(15),
+    nombres: "Kevin Arturo",
+    apellidos: "Díaz Herrera",
+    dni: "72456890",
+    correo: "kdiaz@industriasandinas.pe",
+    cargo: "Auxiliar",
+    puesto: "Auxiliar de Despacho y Almacén",
+    area: "Logística y Almacén",
+    sede: "Almacén Callao",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(16),
+    nombres: "Rosa María",
+    apellidos: "Ccahuana Ticona",
+    dni: "71890345",
+    correo: "rccahuana@industriasandinas.pe",
+    cargo: "Auxiliar",
+    puesto: "Auxiliar de Recepción de Mercadería",
+    area: "Logística y Almacén",
+    sede: "Almacén Callao",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(17),
+    nombres: "Pedro Pablo",
+    apellidos: "Espinoza Romero",
+    dni: "45123678",
+    correo: "pespinoza@industriasandinas.pe",
+    cargo: "Técnico",
+    puesto: "Técnico Electricista Industrial",
+    area: "Mantenimiento",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(18),
+    nombres: "Oscar Daniel",
+    apellidos: "Medina Lozano",
+    dni: "46908712",
+    correo: "omedina@industriasandinas.pe",
+    cargo: "Técnico",
+    puesto: "Técnico Mecánico de Planta",
+    area: "Mantenimiento",
+    sede: "Planta Ate",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(19),
+    nombres: "Sofía Alejandra",
+    apellidos: "Cáceres Pinto",
+    dni: "73214569",
+    correo: "scaceres@industriasandinas.pe",
+    cargo: "Analista",
+    puesto: "Analista de Control de Calidad",
+    area: "Calidad y Laboratorio",
+    sede: "Planta Arequipa",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(20),
+    nombres: "Víctor Hugo",
+    apellidos: "Benites Alva",
+    dni: "18209451",
+    correo: "vbenites@industriasandinas.pe",
+    cargo: "Conductor",
+    puesto: "Conductor de Tractocamión A-IIIC",
+    area: "Distribución",
+    sede: "Base Trujillo",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(21),
+    nombres: "Juan Carlos",
+    apellidos: "Paredes Luján",
+    dni: "44981235",
+    correo: "jparedes@industriasandinas.pe",
+    cargo: "Conductor",
+    puesto: "Conductor de Unidad Interprovincial",
+    area: "Distribución",
+    sede: "Base Trujillo",
+    activo: true
+  },
+  {
+    id_empleado: NumberInt(22),
+    nombres: "Andrea Estefanía",
+    apellidos: "Campos Ruiz",
+    dni: "74561209",
+    correo: "acampos@industriasandinas.pe",
+    cargo: "Analista",
+    puesto: "Analista Contable Senior",
+    area: "Administración y Finanzas",
+    sede: "Sede San Isidro",
+    activo: true
+  },
+
+  // --- Personal Inactivo (para consultas de histórico / bajas) ---
+  {
+    id_empleado: NumberInt(23),
+    nombres: "Renzo Gabriel",
+    apellidos: "Figueroa Soto",
+    dni: "71239845",
+    correo: "rfigueroa@industriasandinas.pe",
+    cargo: "Operario",
+    puesto: "Ayudante de Soldadura",
+    area: "Producción",
+    sede: "Planta Ate",
+    activo: false
+  },
+  {
+    id_empleado: NumberInt(24),
+    nombres: "Milagros Yaneth",
+    apellidos: "Córdova Pérez",
+    dni: "73901284",
+    correo: "mcordova@industriasandinas.pe",
+    cargo: "Asistente",
+    puesto: "Asistente de Tesorería",
+    area: "Administración y Finanzas",
+    sede: "Sede San Isidro",
+    activo: false
+  }
+]);

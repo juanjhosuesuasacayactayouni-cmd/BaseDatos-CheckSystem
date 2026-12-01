@@ -1,0 +1,46 @@
+{
+  "$jsonSchema": {
+    "bsonType": "object",
+    "title": "Validación de esquema para incidentes",
+    "required": [
+      "id_incidente", "fecha_hora", "categoria",
+      "descripcion", "id_registrador", "ubicacion"
+    ],
+    "properties": {
+      "_id": { "bsonType": "objectId" },
+      "id_incidente": { "bsonType": "int", "minimum": 1 },
+      "fecha_hora": { "bsonType": "date" },
+      "categoria": { "bsonType": "string", "minLength": 3 },
+      "descripcion": { "bsonType": "string", "minLength": 5 },
+      "id_registrador": { "bsonType": "int", "minimum": 1 },
+      "ubicacion": {
+        "bsonType": "object",
+        "required": ["id_area", "area", "sede"],
+        "properties": {
+          "id_area": { "bsonType": "int", "minimum": 1 },
+          "area": { "bsonType": "string", "minLength": 2 },
+          "sede": { "bsonType": "string", "minLength": 2 }
+        }
+      },
+      "medidas_preventivas": {
+        "bsonType": "array",
+        "items": {
+          "bsonType": "object",
+          "required": [
+            "id_medida", "id_responsable", "descripcion",
+            "fecha_implementacion", "evaluacion_efectividad"
+          ],
+          "properties": {
+            "id_medida": { "bsonType": "int", "minimum": 1 },
+            "id_responsable": { "bsonType": "int", "minimum": 1 },
+            "descripcion": { "bsonType": "string", "minLength": 5 },
+            "fecha_implementacion": { "bsonType": "date" },
+            "evaluacion_efectividad": {
+              "enum": ["Efectiva", "Parcial", "No efectiva", "Pendiente de evaluar"]
+            }
+          }
+        }
+      }
+    }
+  }
+}
